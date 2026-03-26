@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Danh sách sinh viên </h1>
+    <div style="margin-bottom: 20px;">
+    <input type="text" placeholder="Tên Sinh Viên" id="student_name"/>
+    <input type="number" placeholder="Tuổi" id="student_age"/>   <!-- Sửa id -->
+    <input type="text" placeholder="Lớp (ví dụ: 10A)" id="student_class"/>
+    
+    <button id="btn_add">Thêm Sinh Viên</button>
+    <button id="btn_update" style="display: none;">Cập nhật</button>
+    <button id="btn_cancel" style="display: none;">Hủy</button>
+</div>
+    <table border="2">
+        <thead>
+            <tr>
+                <th>STT</th>
+                <th>Tên sinh viên</th>
+                <th>tuổi</th>
+                <th>lớp</th>
+                <th>hành dộng</th>
+            </tr>
+        </thead>
+        <tbody id="table">
+
+        </tbody>
+
+         <ul id="main">
+            
+        </ul>
+
+
+    </table>
+    <script src="./baitonghop.js"></script>
+</body>
+</html>
